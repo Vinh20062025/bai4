@@ -1,0 +1,138 @@
+!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<title>Bài 4 - Thiết kế nội dung theo mẫu</title>
+<style>
+  body {
+    font-family: 'Times New Roman', serif;
+    background: #fff;
+    margin: 20px;
+  }
+  .box {
+    width: 520px;
+    border: 1px solid black;
+    padding: 15px 20px 20px 20px;
+    position: relative;
+    background: url('https://khoinguonsangtao.vn/wp-content/uploads/2022/07/hinh-nen-hoa-dep-tu-nhien.jpg') no-repeat center center;
+    background-size: 80% auto;
+    background-repeat: no-repeat;
+    /* Nền trắng trong suốt để chữ rõ nét trên ảnh nền */
+    background-color: rgba(255, 255, 255, 0.85);
+  }
+  ol.top-list {
+    margin: 0 0 5px 0;
+    padding-left: 20px;
+  }
+  ol.top-list > li {
+    margin-bottom: 3px;
+    font-size: 14px;
+  }
+  ol.top-list > li:nth-child(2) a {
+    color: #993399; /* tím */
+    text-decoration: underline;
+  }
+  hr {
+    margin: 10px 0 12px 0;
+    border: none;
+    border-top: 1px solid #bbb;
+  }
+  .red-title {
+    color: red;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  ul.sub-list {
+    margin: 5px 0 10px 10px;
+    padding-left: 0;
+    list-style: none;
+  }
+  ul.sub-list li {
+    margin-bottom: 3px;
+    font-size: 13px;
+  }
+  ul.sub-list li a {
+    color: blue;
+    text-decoration: underline;
+    font-size: 13px;
+  }
+  ol.main-list {
+    list-style-type: upper-roman;
+    margin-left: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 13px;
+  }
+  ol.main-list li {
+    margin-bottom: 6px;
+  }
+  ol.sub-list-1 {
+    list-style-type: decimal;
+    margin-left: 20px;
+    font-size: 13px;
+  }
+  ol.sub-list-1 li {
+    margin-bottom: 3px;
+  }
+  .strike {
+    text-decoration: line-through;
+    color: #777;
+  }
+  .back-top {
+    text-align: right;
+    margin-top: 15px;
+  }
+  .back-top a {
+    color: blue;
+    text-decoration: underline;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<a id="top"></a>
+
+<div class="box">
+  <ol class="top-list">
+    <li>Kỹ thuật viên tin học</li>
+    <li><a href="ChuongTrinhDTWeb.html">Chuyên ngành Website</a></li>
+  </ol>
+
+  <hr />
+
+  <div class="red-title">Kỹ thuật viên tin học</div>
+
+  <ul class="sub-list">
+    <li><a href="#hocphanI">Học phần I</a></li>
+    <li><a href="#hocphanII">Học phần II</a></li>
+    <li><a href="#hocphanIII">Học phần III</a></li>
+  </ul>
+
+  <ol class="main-list">
+    <li id="hocphanI">Tin Học Căn Bản
+      <ol class="sub-list-1">
+        <li>Tổng quan cấu trúc máy tính</li>
+        <li><span class="strike">Hệ điều hành Windows &amp; Internet</span></li>
+      </ol>
+    </li>
+    <li id="hocphanII">Tin Học Văn Phòng
+      <ol class="sub-list-1">
+        <li><span class="strike">Microsoft Word</span></li>
+        <li>MicroSoft Excel</li>
+      </ol>
+    </li>
+    <li id="hocphanIII">Tin Học Quản Lý
+      <ol class="sub-list-1">
+        <li>Microsoft Access</li>
+        <li>MicroSoft PowerPoint</li>
+      </ol>
+    </li>
+  </ol>
+
+  <div class="back-top"><a href="#top">Đầu trang</a></div>
+</div>
+
+</body>
+</html>
